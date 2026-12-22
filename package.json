@@ -41,7 +41,7 @@
 		"@astrojs/sitemap": "^3.7.7",
 		"astro": "^7.4.14",
 		"astro-compressor": "^2.0.1",
-		"sass": "^1.108.0",
+		"sass": "^1.109.0",
 		"sass-embedded": "^1.108.2",
 		"satteri-external-links": "^0.1.1"
 	},
