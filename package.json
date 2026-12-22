@@ -42,7 +42,7 @@
 		"astro": "^7.4.14",
 		"astro-compressor": "^2.0.1",
 		"sass": "^1.109.0",
-		"sass-embedded": "^1.108.2",
+		"sass-embedded": "^1.109.0",
 		"satteri-external-links": "^0.1.1"
 	},
 	"devDependencies": {
